@@ -11,7 +11,7 @@
     "start": "node server.mjs",
     "test": "node --experimental-strip-types --test"
   },
-  "license": "MIT",
+  "license": "ISC",
   "devDependencies": {
     "specguard-ts": "github:yatfa-ai/specguard-ts"
   }
